@@ -16,11 +16,3 @@ The platform also includes Prometheus and Grafana for observability, Alertmanage
 Built with ❤️ by **Saranjib Kuanar**
 
 </div>
-
-
-
-
-
-## Author
-
-Saranjib Kuanar
